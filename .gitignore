@@ -1,0 +1,47 @@
+# Premake-generated projects, makefiles and binaries
+/build/
+/bin/
+
+# Visual Studio and local editor state
+.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.code-workspace
+.vscode/
+.idea/
+xcuserdata/
+*.xcuserstate
+
+# C++ artifacts from builds outside the Premake output directories
+*.obj
+*.o
+*.pch
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.exe
+*.lib
+*.a
+*.dll
+*.dylib
+*.dSYM/
+
+# Keep bundled raylib dependencies available to fresh clones
+!/vendor/raylib-win32/lib/*.lib
+!/vendor/raylib/lib/*.a
+!/vendor/raylib/lib/*.dylib
+
+# Local assistant settings and hook caches
+.claude/settings.local.json
+__pycache__/
+*.pyc
+
+# Operating system metadata
+.DS_Store
+._*
+Thumbs.db
+github_setup.md
+Desktop.ini
