@@ -1,7 +1,7 @@
 # Snake AI
 
 <!-- Save the demo as docs/gameplay.gif, then uncomment the image below. -->
-<!-- ![Snake AI gameplay showing the pilot navigating around high-cost cells](docs/gameplay.gif) -->
+ ![Snake AI gameplay showing the pilot navigating around high-cost cells](docs/render.gif) 
 
 A C++17 Snake game built with raylib. Collect a power-up to hand control to the AI for 10 seconds. Toggle the route overlay to see when a longer path to fruit costs less than a direct one.
 
